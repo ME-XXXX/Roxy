@@ -1,13 +1,13 @@
 {
   "notices": [
     {
-      "id": "n-1796232003446",
-      "title": "Roxy 更新提醒",
-      "body": "这是一条测试公告，用来验证「服务端发、客户端弹」这条路。\n图片、标题、正文都能自己改，改完当场生效，不用重新发版。",
-      "level": "info",
+      "id": "n-1796232400914",
+      "title": "期中成绩已发布",
+      "body": "教务系统已开放期中成绩查询。点「知道了」进去看，成绩有疑问请在这周内联系任课老师。",
+      "level": "warn",
       "once": true,
-      "image": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-843fcabf.png"
+      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-7db8a4d4.png"
     }
   ],
-  "updatedAt": "2026-12-02T17:20:05.804Z"
+  "updatedAt": "2026-12-02T17:26:43.538Z"
 }
