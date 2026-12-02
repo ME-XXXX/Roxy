@@ -1,17 +1,17 @@
 {
   "versionCode": 15,
   "versionName": "0.3.4",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk",
+  "apkUrl": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk",
   "apkUrlFallback": [
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk",
-    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk"
+    "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk",
+    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk"
   ],
-  "sha256": "832cf3f7783139bec0e8f72809cdb41cda00e2a12e72a6e2686e0c8e6888ee57",
+  "sha256": "00f98d3ce207b3fabf2f2d4251e4a2b772239d223cf909a964b2fa7485f2ef1f",
   "size": 2819607,
   "changelog": "1. 应用内更新改为 Ed25519 签名校验\n2. 更新清单三路 CDN 回退，国内可用\n3. 支持灰度发布（rollout）",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T15:04:10.353Z"
+  "published_at": "2026-12-02T15:07:02.886Z"
 }
