@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "url": "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@e8e1c9a1f599c6e3bbdee5c0db1c137002e8d80f/releases/1.0.0/bundle.zip",
+  "url_fallback": [
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@e8e1c9a1f599c6e3bbdee5c0db1c137002e8d80f/releases/1.0.0/bundle.zip",
+    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@e8e1c9a1f599c6e3bbdee5c0db1c137002e8d80f/releases/1.0.0/bundle.zip"
+  ],
+  "sha256": "60bcb86b441f1627c646a517f2eb99dbaefd100c1996c602c3d20a92f17ba341",
+  "size": 34,
+  "min_app_version": "1.0.0",
+  "rollback_to": null,
+  "rollout": 100,
+  "published_at": "2026-12-02T14:25:53.029Z"
+}
