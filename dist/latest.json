@@ -1,17 +1,17 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.5",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk",
+  "versionCode": 17,
+  "versionName": "0.3.6",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@c8b3c36c0549cca84e25cfc16b3b473487bfe894/apk/Roxy-0.3.6-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@c8b3c36c0549cca84e25cfc16b3b473487bfe894/apk/Roxy-0.3.6-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@c8b3c36c0549cca84e25cfc16b3b473487bfe894/apk/Roxy-0.3.6-release.apk"
   ],
-  "sha256": "31aa807aa794934d47e12ca1cc8bceb23f14b71c5f3cbee6ba2c14838f9026de",
+  "sha256": "caa34ce7d1a2909ccf61046f8f367ca5248100efa5fce1c76806d1a4ba876584",
   "size": 2819607,
-  "changelog": "1. 新增公告：服务端发一条，客户端打开就能看到（可带图）\n2. 公告与更新共用签名链路，改文案不用发版",
+  "changelog": "1. 清单改走 GitHub 反代，公告/更新生效更快\n2. 公告支持图片，失败不影响文字显示\n3. 修复灰度分桶在部分设备上算出负数的问题",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T17:24:47.723Z"
+  "published_at": "2026-12-02T17:32:40.130Z"
 }
