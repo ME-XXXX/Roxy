@@ -1,13 +1,4 @@
 {
-  "notices": [
-    {
-      "id": "n-1796232712742",
-      "title": "校园网维护通知",
-      "body": "本周六 00:00-06:00 校园网升级，期间教务查询和课表同步可能失败，请避开该时段。",
-      "level": "urgent",
-      "once": true,
-      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-a0ee62e2.png"
-    }
-  ],
-  "updatedAt": "2026-12-02T17:31:55.039Z"
+  "notices": [],
+  "updatedAt": "2026-12-02T17:35:22.445Z"
 }
