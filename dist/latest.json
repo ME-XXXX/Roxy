@@ -1,17 +1,17 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.4",
-  "apkUrl": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk",
+  "versionCode": 16,
+  "versionName": "0.3.5",
+  "apkUrl": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk",
   "apkUrlFallback": [
-    "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk",
-    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@4d57f52c27cb5f2a8b0d31542ad0b451db4acc67/apk/Roxy-0.3.4-release.apk"
+    "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk",
+    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk"
   ],
-  "sha256": "00f98d3ce207b3fabf2f2d4251e4a2b772239d223cf909a964b2fa7485f2ef1f",
+  "sha256": "31e09afd5575014edc28d7d940a1decb1b1de391b64235ec0dabaebb92b4bf68",
   "size": 2819607,
-  "changelog": "1. 应用内更新改为 Ed25519 签名校验\n2. 更新清单三路 CDN 回退，国内可用\n3. 支持灰度发布（rollout）",
+  "changelog": "1. 新增公告：服务端发一条，客户端打开就能看到（可带图）\n2. 公告与更新共用签名链路，改文案不用发版",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T15:07:02.886Z"
+  "published_at": "2026-12-02T17:22:35.266Z"
 }
