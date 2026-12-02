@@ -1,17 +1,17 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.3",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk",
+  "versionCode": 15,
+  "versionName": "0.3.4",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk",
   "apkUrlFallback": [
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk",
-    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk"
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk",
+    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@247a4dad42cfe1e3fcecc41a07dd2558b91847a6/apk/Roxy-0.3.4-release.apk"
   ],
-  "sha256": "c6d45f27bc6fc0f33affa0a31d250bfbc45b6fb6d3503c78f01e554001216ccf",
-  "size": 2786839,
-  "changelog": "1. 修复课表周次偏移\n2. 优化启动速度\n3. 应用内更新改为签名校验",
+  "sha256": "832cf3f7783139bec0e8f72809cdb41cda00e2a12e72a6e2686e0c8e6888ee57",
+  "size": 2819607,
+  "changelog": "1. 应用内更新改为 Ed25519 签名校验\n2. 更新清单三路 CDN 回退，国内可用\n3. 支持灰度发布（rollout）",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T14:57:54.142Z"
+  "published_at": "2026-12-02T15:04:10.353Z"
 }
