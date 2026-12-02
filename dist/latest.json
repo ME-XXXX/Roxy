@@ -1,0 +1,17 @@
+{
+  "versionCode": 14,
+  "versionName": "0.3.3",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk",
+  "apkUrlFallback": [
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk",
+    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@98186111d3538af027979a77cb749dbe829f16c3/apk/Roxy-0.3.3-release.apk"
+  ],
+  "sha256": "c6d45f27bc6fc0f33affa0a31d250bfbc45b6fb6d3503c78f01e554001216ccf",
+  "size": 2786839,
+  "changelog": "1. 修复课表周次偏移\n2. 优化启动速度\n3. 应用内更新改为签名校验",
+  "force": false,
+  "minSupported": 0,
+  "rollout": 100,
+  "config": {},
+  "published_at": "2026-12-02T14:57:54.142Z"
+}
