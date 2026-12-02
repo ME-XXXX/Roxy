@@ -1,17 +1,17 @@
 {
   "versionCode": 16,
   "versionName": "0.3.5",
-  "apkUrl": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk",
   "apkUrlFallback": [
-    "https://gcore.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk",
-    "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@6e544d180ec1a9e4771b279cc5a226341fe0c59d/apk/Roxy-0.3.5-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@3178ba4bb58fd0c1e166b7bcec7cc669a16e458d/apk/Roxy-0.3.5-release.apk"
   ],
-  "sha256": "31e09afd5575014edc28d7d940a1decb1b1de391b64235ec0dabaebb92b4bf68",
+  "sha256": "31aa807aa794934d47e12ca1cc8bceb23f14b71c5f3cbee6ba2c14838f9026de",
   "size": 2819607,
   "changelog": "1. 新增公告：服务端发一条，客户端打开就能看到（可带图）\n2. 公告与更新共用签名链路，改文案不用发版",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T17:22:35.266Z"
+  "published_at": "2026-12-02T17:24:47.723Z"
 }
