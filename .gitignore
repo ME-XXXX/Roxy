@@ -1,0 +1,18 @@
+# 密钥与凭据，绝不进 git
+update_priv.pem
+update_pub.pem
+update_pub.raw
+
+# 本地临时文件
+.rollout.tmp
+manifest.json
+manifest.sig
+
+# 依赖
+node_modules/
+.wrangler/
+.dev.vars
+
+# 日志下载下来的东西
+logs-*/
+*.jsonl.zst

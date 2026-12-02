@@ -1,0 +1,29 @@
+# Cloudflare Worker 配置
+# 详细说明见 README.md
+
+name = "app-backend"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# ---- KV：只存 manifest / 签名 / 灰度比例（读多写少）----
+# 把 PASTE_KV_ID_HERE 换成 `npx wrangler kv namespace create KV` 输出的 id
+[[kv_namespaces]]
+binding = "KV"
+id = "eec89ccca95c45469afdf5c7f0eab733"
+
+# ---- R2：日志本体存这里 ----
+# 名字必须和你在控制台创建的桶一致；不开通 R2 就先注释掉这三行，
+# 并把 src/index.js 里的 R2 写盘改成写 KV（README 第 6 节有降级写法）
+[[r2_buckets]]
+binding = "LOGS"
+bucket_name = "app-logs"
+
+[vars]
+# 单个日志包最大字节数，2 MB
+MAX_BODY = "2097152"
+# 每个 client 每天允许上报次数，0 = 关闭（省 KV 写额度，建议先关）
+DAILY_QUOTA = "0"
+
+# 让 wrangler tail 能看到日志
+[observability]
+enabled = true
