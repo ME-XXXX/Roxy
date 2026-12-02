@@ -1,0 +1,13 @@
+{
+  "notices": [
+    {
+      "id": "n-1796232003446",
+      "title": "Roxy 更新提醒",
+      "body": "这是一条测试公告，用来验证「服务端发、客户端弹」这条路。\n图片、标题、正文都能自己改，改完当场生效，不用重新发版。",
+      "level": "info",
+      "once": true,
+      "image": "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-843fcabf.png"
+    }
+  ],
+  "updatedAt": "2026-12-02T17:20:05.804Z"
+}
