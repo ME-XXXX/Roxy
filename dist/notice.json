@@ -9,6 +9,13 @@
       "pinned": true
     },
     {
+      "id": "n-1796309177063",
+      "title": "测试公告 1",
+      "body": "第 1 条。",
+      "level": "info",
+      "once": true
+    },
+    {
       "id": "n-1796308435905",
       "title": "第一次通知",
       "body": "blast现场",
@@ -17,5 +24,5 @@
       "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:46:08.152Z"
+  "updatedAt": "2026-12-03T14:46:18.775Z"
 }
