@@ -1,4 +1,13 @@
 {
-  "notices": [],
-  "updatedAt": "2026-12-02T17:35:22.445Z"
+  "notices": [
+    {
+      "id": "n-1796300722927",
+      "title": "第一次通知",
+      "body": "测试",
+      "level": "info",
+      "image": "",
+      "once": true
+    }
+  ],
+  "updatedAt": "2026-12-03T12:25:22.927131Z"
 }
