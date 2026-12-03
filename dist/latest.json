@@ -1,17 +1,17 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk",
+  "versionCode": 26,
+  "versionName": "0.4.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk"
   ],
-  "sha256": "10389890793e66c79dc16bcd65fa402dbb84245f672f00173901c8a6b15f0e56",
-  "size": 3681592,
-  "changelog": "充值页去掉半透明叠层 / 公告图片本地缓存，不再每次重新下载 / 饮水页右上角「获取方法」高亮 / 洗澡密码可用手机号收验证码设置 / 教程文案与截图更新",
+  "sha256": "550f777b64acc6ae9341e7016eea6bd93e142208751ed9b53b2fce59a7bf6583",
+  "size": 3697976,
+  "changelog": "水电费总览升级：余额进度条 + 预计可用天数，点进详情看每日用量与充值流水（按时间/按人）；每日用量显示具体数值，新增每日明细表（日期/用量/当天剩余）；修复充值页背景透明串层；公告图片本地缓存不再重复下载。",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T16:47:37.097Z"
+  "published_at": "2026-12-03T17:53:25.890Z"
 }
