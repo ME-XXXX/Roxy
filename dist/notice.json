@@ -1,13 +1,12 @@
 {
   "notices": [
     {
-      "id": "n-1796300900308",
-      "title": "第一次通知",
-      "body": "blast现场",
+      "id": "n-exam-week",
+      "title": "考试周作息调整",
+      "body": "12 月 15 日起进入考试周，课表按新作息执行：第 1-2 节 08:30 开始，晚课 18:40 开始。具体安排以教务系统为准。",
       "level": "info",
-      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-19465dfb.webp",
       "once": true
     }
   ],
-  "updatedAt": "2026-12-03T12:28:20.308585Z"
+  "updatedAt": "2026-12-03T14:09:57.231Z"
 }
