@@ -1,17 +1,17 @@
 {
   "versionCode": 21,
   "versionName": "0.4.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@da16316492779785d11cb8783f261a66f42cd35f/apk/Roxy-0.4.0-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@da16316492779785d11cb8783f261a66f42cd35f/apk/Roxy-0.4.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@da16316492779785d11cb8783f261a66f42cd35f/apk/Roxy-0.4.0-release.apk"
   ],
   "sha256": "5f884f735f67871952e1f69554c5aaa32670dd6de3189dc05acb0ba6ed0989f4",
   "size": 3014928,
-  "changelog": "",
+  "changelog": "1. 通知页：置顶 + 最近 4 条，正文长按可复制\n2. 弹窗改不透明卡片，图片可点开看大图并保存\n3. 新增背景图亮度调节，默认 40%\n4. 二级弹窗统一不透明背景\n5. 通知先读本地缓存，断网也能看\n6. 修复自动更新提示“所有 CDN 都不可用”",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T15:11:45.254368Z"
+  "published_at": "2026-12-03T15:22:44.638Z"
 }
