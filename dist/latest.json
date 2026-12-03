@@ -1,17 +1,17 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk",
+  "versionCode": 24,
+  "versionName": "0.4.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk"
   ],
-  "sha256": "4ae05cc1568a88e681cda75dc7157eba8e5d9000b50ebf4bd836ea3514fe39d2",
-  "size": 3031312,
-  "changelog": "喝水页与账号页新增「获取方法」高亮按钮；从喝水页可直接查看账号获取方法",
+  "sha256": "b7052da563056fb4cf478a3908dc663a1ab8b4a2612d6f3d74328115237081c1",
+  "size": 3047696,
+  "changelog": "设置页新增「设置密码」：手机号 + 短信验证码直接设/改趣智校园密码，没设过密码的号也能用",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T15:55:13.479Z"
+  "published_at": "2026-12-03T16:07:09.125Z"
 }
