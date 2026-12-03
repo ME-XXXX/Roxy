@@ -1,6 +1,14 @@
 {
   "notices": [
     {
+      "id": "n-1796309167475",
+      "title": "置顶：期末复习周安排",
+      "body": "图书馆 24 小时开放。",
+      "level": "info",
+      "once": true,
+      "pinned": true
+    },
+    {
       "id": "n-1796308435905",
       "title": "第一次通知",
       "body": "blast现场",
@@ -9,5 +17,5 @@
       "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:33:55.905602Z"
+  "updatedAt": "2026-12-03T14:46:08.152Z"
 }
