@@ -1,17 +1,17 @@
 {
-  "versionCode": 21,
-  "versionName": "0.4.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@747b8abc2aac928ebb4813ac55e789a4f0262eed/apk/Roxy-0.4.0-release.apk",
+  "versionCode": 22,
+  "versionName": "0.4.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@747b8abc2aac928ebb4813ac55e789a4f0262eed/apk/Roxy-0.4.0-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@747b8abc2aac928ebb4813ac55e789a4f0262eed/apk/Roxy-0.4.0-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk"
   ],
-  "sha256": "bfd4b7badf8440f796e34f44bc5121fa6d594147628b26165c8f8ce66bcc1141",
+  "sha256": "9c3b8c4c1be161c5f9ef8bdde4e122bfbebbbf7dfff063175398aea984c3d0dd",
   "size": 3031312,
-  "changelog": "1. 通知页：置顶 + 最近 4 条，正文长按可复制\n2. 弹窗改不透明卡片，图片可点开看大图并保存\n3. 新增背景图亮度调节，默认 40%\n4. 二级弹窗统一不透明背景\n5. 通知先读本地缓存，断网也能看\n6. 修复自动更新提示“所有 CDN 都不可用”",
+  "changelog": "1. 通知正文支持长按选择复制\n2. 通知页底部提示补充“长按文字可复制”\n3. 其余与 0.4.0 相同",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T15:23:38.455Z"
+  "published_at": "2026-12-03T15:29:14.423Z"
 }
