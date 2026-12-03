@@ -1,17 +1,17 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.1",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk",
+  "versionCode": 23,
+  "versionName": "0.4.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@1b818417d0f9a4a65611dc29d46e0776ba465d7c/apk/Roxy-0.4.1-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@b2abd4e7b3e11c43698366c367a3b5edac9246d3/apk/Roxy-0.4.2-release.apk"
   ],
-  "sha256": "9c3b8c4c1be161c5f9ef8bdde4e122bfbebbbf7dfff063175398aea984c3d0dd",
+  "sha256": "4ae05cc1568a88e681cda75dc7157eba8e5d9000b50ebf4bd836ea3514fe39d2",
   "size": 3031312,
-  "changelog": "1. 通知正文支持长按选择复制\n2. 通知页底部提示补充“长按文字可复制”\n3. 其余与 0.4.0 相同",
+  "changelog": "喝水页与账号页新增「获取方法」高亮按钮；从喝水页可直接查看账号获取方法",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T15:29:14.423Z"
+  "published_at": "2026-12-03T15:55:13.479Z"
 }
