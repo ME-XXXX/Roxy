@@ -1,17 +1,17 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.7",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@7af1f947de336aea8846432da7e2cc0afd6204f7/apk/Roxy-0.3.7-release.apk",
+  "versionCode": 19,
+  "versionName": "0.3.8",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@7af1f947de336aea8846432da7e2cc0afd6204f7/apk/Roxy-0.3.7-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@7af1f947de336aea8846432da7e2cc0afd6204f7/apk/Roxy-0.3.7-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk"
   ],
-  "sha256": "e96ad0976947a1d857c7f25cbdd37b2bb1f7e11e20eedf5a2af3d455a9380de1",
+  "sha256": "da03fc94201b7c6eeb4e502f4290bb8e092f97b1a5eed6505a9b7cb4a974e03b",
   "size": 2819607,
-  "changelog": "1. 公告和更新清单改走 GitHub API 实时源，发出去几秒内就能收到\n2. 原来的反代/jsDelivr 保留为兜底",
+  "changelog": "修复「检查更新」一直报「所有 CDN 都不可用」：原因是检查更新在界面线程里发网络请求，被系统拦截，所有源瞬间失败。现已改到后台线程，检查恢复正常。装完这一版之后，以后就能正常收到更新提示了。",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-02T17:35:15.305Z"
+  "published_at": "2026-12-03T05:07:30.454Z"
 }
