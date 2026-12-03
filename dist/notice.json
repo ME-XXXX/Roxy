@@ -9,6 +9,14 @@
       "pinned": true
     },
     {
+      "id": "n-1796309453119",
+      "title": "带图公告：食堂营业时间",
+      "body": "二楼延长到 20:30。点图片可以看大图并保存。",
+      "level": "warn",
+      "once": true,
+      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-843fcabf.png"
+    },
+    {
       "id": "n-1796309221824",
       "title": "测试公告 5",
       "body": "第 5 条。",
@@ -28,14 +36,7 @@
       "body": "第 3 条。",
       "level": "info",
       "once": true
-    },
-    {
-      "id": "n-1796309186551",
-      "title": "测试公告 2",
-      "body": "第 2 条。",
-      "level": "info",
-      "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:47:03.966Z"
+  "updatedAt": "2026-12-03T14:51:01.152Z"
 }
