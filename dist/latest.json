@@ -1,17 +1,17 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.8",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk",
+  "versionCode": 21,
+  "versionName": "0.4.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@703948319b8f1c451db5b69680fdc793e5f48e44/apk/app-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@a572877ab5ed30027b76af97e364f5cbccd7b70a/apk/Roxy-0.4.0-release.apk"
   ],
-  "sha256": "da03fc94201b7c6eeb4e502f4290bb8e092f97b1a5eed6505a9b7cb4a974e03b",
-  "size": 2819607,
-  "changelog": "修复「检查更新」一直报「所有 CDN 都不可用」：原因是检查更新在界面线程里发网络请求，被系统拦截，所有源瞬间失败。现已改到后台线程，检查恢复正常。装完这一版之后，以后就能正常收到更新提示了。",
+  "sha256": "5f884f735f67871952e1f69554c5aaa32670dd6de3189dc05acb0ba6ed0989f4",
+  "size": 3014928,
+  "changelog": "",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T05:07:30.454Z"
+  "published_at": "2026-12-03T15:11:45.254368Z"
 }
