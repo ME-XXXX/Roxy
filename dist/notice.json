@@ -8,15 +8,7 @@
       "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-bd041622.webp",
       "once": true,
       "pinned": true
-    },
-    {
-      "id": "n-1796309453119",
-      "title": "带图公告：食堂营业时间",
-      "body": "二楼延长到 20:30。点图片可以看大图并保存。",
-      "level": "warn",
-      "once": true,
-      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-843fcabf.png"
     }
   ],
-  "updatedAt": "2026-12-03T15:38:37.010039Z"
+  "updatedAt": "2026-12-03T15:42:33.933092Z"
 }
