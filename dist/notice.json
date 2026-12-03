@@ -9,6 +9,13 @@
       "pinned": true
     },
     {
+      "id": "n-1796309221824",
+      "title": "测试公告 5",
+      "body": "第 5 条。",
+      "level": "info",
+      "once": true
+    },
+    {
       "id": "n-1796309212840",
       "title": "测试公告 4",
       "body": "第 4 条。",
@@ -28,14 +35,7 @@
       "body": "第 2 条。",
       "level": "info",
       "once": true
-    },
-    {
-      "id": "n-1796309177063",
-      "title": "测试公告 1",
-      "body": "第 1 条。",
-      "level": "info",
-      "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:46:53.951Z"
+  "updatedAt": "2026-12-03T14:47:03.966Z"
 }
