@@ -1,13 +1,13 @@
 {
   "notices": [
     {
-      "id": "n-1796308276238",
+      "id": "n-1796308435905",
       "title": "第一次通知",
       "body": "blast现场",
       "level": "info",
-      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-19465dfb.webp",
+      "image": "",
       "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:31:16.238302Z"
+  "updatedAt": "2026-12-03T14:33:55.905602Z"
 }
