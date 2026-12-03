@@ -1,17 +1,17 @@
 {
-  "versionCode": 24,
-  "versionName": "0.4.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk",
+  "versionCode": 25,
+  "versionName": "0.4.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@460650027315331a7a109227838052165162a9df/apk/Roxy-0.4.3-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@d4c6e5a38149dd642835b7d3e64b2d28f4773708/apk/Roxy-0.4.2-release.apk"
   ],
-  "sha256": "b7052da563056fb4cf478a3908dc663a1ab8b4a2612d6f3d74328115237081c1",
-  "size": 3047696,
-  "changelog": "设置页新增「设置密码」：手机号 + 短信验证码直接设/改趣智校园密码，没设过密码的号也能用",
+  "sha256": "10389890793e66c79dc16bcd65fa402dbb84245f672f00173901c8a6b15f0e56",
+  "size": 3681592,
+  "changelog": "充值页去掉半透明叠层 / 公告图片本地缓存，不再每次重新下载 / 饮水页右上角「获取方法」高亮 / 洗澡密码可用手机号收验证码设置 / 教程文案与截图更新",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T16:07:09.125Z"
+  "published_at": "2026-12-03T16:47:37.097Z"
 }
