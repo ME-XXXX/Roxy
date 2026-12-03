@@ -16,21 +16,7 @@
       "level": "warn",
       "once": true,
       "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-843fcabf.png"
-    },
-    {
-      "id": "n-1796309221824",
-      "title": "测试公告 5",
-      "body": "第 5 条。",
-      "level": "info",
-      "once": true
-    },
-    {
-      "id": "n-1796309212840",
-      "title": "测试公告 4",
-      "body": "第 4 条。",
-      "level": "info",
-      "once": true
     }
   ],
-  "updatedAt": "2026-12-03T15:38:30.895036Z"
+  "updatedAt": "2026-12-03T15:38:37.010039Z"
 }
