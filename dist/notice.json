@@ -1,10 +1,11 @@
 {
   "notices": [
     {
-      "id": "n-1796309167475",
-      "title": "置顶：期末复习周安排",
-      "body": "图书馆 24 小时开放。",
+      "id": "n-1796310624227",
+      "title": "通知功能测试",
+      "body": "香港BLAST",
       "level": "info",
+      "image": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@main/img/notice/notice-bd041622.webp",
       "once": true,
       "pinned": true
     },
@@ -38,5 +39,5 @@
       "once": true
     }
   ],
-  "updatedAt": "2026-12-03T14:51:01.152Z"
+  "updatedAt": "2026-12-03T15:10:24.631434Z"
 }
