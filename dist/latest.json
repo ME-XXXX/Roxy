@@ -1,17 +1,17 @@
 {
-  "versionCode": 26,
-  "versionName": "0.4.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk",
+  "versionCode": 27,
+  "versionName": "0.4.4",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@a8a875b26664a84beb84b1fd0507ff59f5945eb1/apk/app-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk"
   ],
-  "sha256": "550f777b64acc6ae9341e7016eea6bd93e142208751ed9b53b2fce59a7bf6583",
+  "sha256": "ff46118a243a15c27dcf75a4d1d66b183202c19d0836a4f49715af6ba894e22c",
   "size": 3697976,
-  "changelog": "水电费总览升级：余额进度条 + 预计可用天数，点进详情看每日用量与充值流水（按时间/按人）；每日用量显示具体数值，新增每日明细表（日期/用量/当天剩余）；修复充值页背景透明串层；公告图片本地缓存不再重复下载。",
+  "changelog": "更新了冷启动后电费水费页面卡住和校历页面看不清字",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-03T17:53:25.890Z"
+  "published_at": "2026-12-04T12:24:36.312431Z"
 }
