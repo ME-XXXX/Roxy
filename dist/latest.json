@@ -1,17 +1,17 @@
 {
-  "versionCode": 27,
-  "versionName": "0.4.4",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk",
+  "versionCode": 28,
+  "versionName": "0.4.5",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/ME-XXXX/Roxy@7919509daf042b5bc7568bf5c2f1d908a9e0a7a9/apk/Roxy-0.4.5-release.apk",
   "apkUrlFallback": [
-    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk",
-    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@47b90779d6dca9b43570a2bf1f51d4cc554320bf/apk/Roxy-0.4.4-release.apk"
+    "https://fastly.jsdelivr.net/gh/ME-XXXX/Roxy@7919509daf042b5bc7568bf5c2f1d908a9e0a7a9/apk/Roxy-0.4.5-release.apk",
+    "https://testingcf.jsdelivr.net/gh/ME-XXXX/Roxy@7919509daf042b5bc7568bf5c2f1d908a9e0a7a9/apk/Roxy-0.4.5-release.apk"
   ],
-  "sha256": "ff46118a243a15c27dcf75a4d1d66b183202c19d0836a4f49715af6ba894e22c",
+  "sha256": "7159a1dd0e244e600707678e762c6a0cec4955aee84d07b3e372ca4847e9d125",
   "size": 3697976,
-  "changelog": "更新了冷启动后电费水费页面卡住和校历页面看不清字",
+  "changelog": "修改了一些操作 优化了连接热水阀的连接速度",
   "force": false,
   "minSupported": 0,
   "rollout": 100,
   "config": {},
-  "published_at": "2026-12-04T12:24:36.312431Z"
+  "published_at": "2026-12-09T10:07:10.772348Z"
 }
